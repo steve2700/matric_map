@@ -3,6 +3,7 @@ import ApsCalculator from "@/components/ApsCalculator";
 import AdSlot from "@/components/AdSlot";
 
 const LINKS = [
+  ["/applications", "2027 applications: what now?", "Where each university stands, and your options if you missed a deadline."],
   ["/matric-results", "Matric results day", "Where to look, what to bring, and what to check."],
   ["/funding", "Funding check", "See whether you may meet the NSFAS bursary or loan income test."],
   ["/rewrite", "Missed your mark?", "Supplementary exams, rewrites, TVET and bridging."],
